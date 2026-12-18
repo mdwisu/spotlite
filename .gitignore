@@ -1,0 +1,13 @@
+/target/
+*.tmp
+*.old
+*.new
+*.pid
+*.log
+spotlite_data.json
+/downloads/
+yt-dlp.exe
+yt-dlp_x86.exe
+yt-dlp
+.DS_Store
+Thumbs.db
